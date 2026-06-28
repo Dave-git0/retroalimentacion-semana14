@@ -1,28 +1,18 @@
 # Registro de bugs priorizado
 
-Completa esta tabla durante la revision del proyecto. Registra minimo 6 hallazgos y corrige minimo 4.
-
-## Escala de prioridad
-
-| Prioridad | Significado |
-|---|---|
-| Alta | Impide que una funcion importante trabaje correctamente o afecta datos |
-| Media | Afecta usabilidad, accesibilidad, claridad o experiencia del usuario |
-| Baja | Es una mejora visual, organizativa o de detalle |
-
 ## Tabla de bugs
 
-| ID | Titulo del bug | Area | Prioridad | Pasos para reproducir | Resultado esperado | Resultado obtenido | Evidencia | Correccion aplicada | Estado |
-|---|---|---|---|---|---|---|---|---|---|
-| BUG-001 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
-| BUG-002 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
-| BUG-003 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
-| BUG-004 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
-| BUG-005 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
-| BUG-006 |  |  | Alta / Media / Baja |  |  |  | evidencias/antes/ |  | Pendiente / Corregido |
+| ID      | Título del bug                                      | Área             | Prioridad | Pasos para reproducir                                | Resultado esperado                              | Resultado obtenido                                 | Evidencia                              | Corrección aplicada                                                                         | Estado    |
+| ------- | --------------------------------------------------- | ---------------- | --------- | ---------------------------------------------------- | ----------------------------------------------- | -------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------- | --------- |
+| BUG-001 | El formulario aceptaba datos incompletos            | Validación       | Alta      | Dejar campos obligatorios vacíos y presionar Guardar | Debe impedir el registro y mostrar errores      | Permitía continuar o mostraba mensajes incompletos | evidencias/antes/formulario-vacio.png  | Se reforzaron las validaciones de campos obligatorios y mensajes de error                   | Corregido |
+| BUG-002 | El teléfono aceptaba letras y menos de 10 dígitos   | JavaScript       | Alta      | Escribir "300abc" o "300123"                         | Debe aceptar únicamente 10 dígitos numéricos    | Permitía valores inválidos                         | evidencias/antes/telefono-invalido.png | Se agregó validación mediante expresión regular para exigir exactamente 10 dígitos          | Corregido |
+| BUG-003 | El correo permitía formatos incorrectos             | Validación       | Alta      | Escribir "correo.com"                                | Debe solicitar un formato de correo válido      | El formulario aceptaba correos inválidos           | evidencias/antes/correo-invalido.png   | Se mejoró la validación utilizando el tipo email y comprobaciones adicionales en JavaScript | Corregido |
+| BUG-004 | La consola mostraba errores de JavaScript           | JavaScript       | Media     | Abrir la página y revisar la consola del navegador   | La consola debe permanecer sin errores críticos | Aparecían errores de referencia y eventos          | evidencias/antes/consola-error.png     | Se corrigieron nombres de funciones, variables y eventos mal enlazados                      | Corregido |
+| BUG-005 | El diseño perdía organización en pantallas pequeñas | CSS / Responsive | Media     | Abrir el sitio desde una vista móvil                 | El contenido debe adaptarse correctamente       | Algunos elementos se desordenaban                  | evidencias/antes/vista-movil.png       | Se ajustó el diseño responsive con mejoras en CSS                                           | Corregido |
+| BUG-006 | Las imágenes carecían de texto alternativo          | Accesibilidad    | Baja      | Revisar el código HTML                               | Todas las imágenes deben incluir atributo `alt` | Algunas imágenes no tenían descripción             | evidencias/antes/imagenes-alt.png      | Se agregaron atributos `alt` descriptivos para mejorar la accesibilidad                     | Corregido |
 
-## Ejemplo de redaccion
+## Ejemplo de redacción
 
-| ID | Titulo del bug | Area | Prioridad | Pasos para reproducir | Resultado esperado | Resultado obtenido | Evidencia | Correccion aplicada | Estado |
-|---|---|---|---|---|---|---|---|---|---|
-| BUG-EJEMPLO | La tabla no se actualiza despues de guardar un visitante | JavaScript / Datos | Alta | Completar el formulario con datos validos y presionar Guardar visitante | El nuevo visitante debe aparecer inmediatamente en la tabla | El registro se guarda en JSON Server, pero la tabla no cambia hasta recargar | evidencias/antes/tabla-no-actualiza.png | Se llamo de nuevo la funcion de carga de visitantes despues del POST | Corregido |
+| ID          | Título del bug                                           | Área               | Prioridad | Pasos para reproducir                                                   | Resultado esperado                                          | Resultado obtenido                                                           | Evidencia                               | Corrección aplicada                                                      | Estado    |
+| ----------- | -------------------------------------------------------- | ------------------ | --------- | ----------------------------------------------------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------ | --------- |
+| BUG-EJEMPLO | La tabla no se actualiza después de guardar un visitante | JavaScript / Datos | Alta      | Completar el formulario con datos válidos y presionar Guardar visitante | El nuevo visitante debe aparecer inmediatamente en la tabla | El registro se guarda en JSON Server, pero la tabla no cambia hasta recargar | evidencias/antes/tabla-no-actualiza.png | Se llamó nuevamente la función que carga los visitantes después del POST | Corregido |

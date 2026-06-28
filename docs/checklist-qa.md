@@ -2,59 +2,59 @@
 
 Marca cada punto cuando lo hayas revisado.
 
-## Instalacion y ejecucion
+## Instalación y ejecución
 
-- [ ] Ejecute `npm install` sin errores.
-- [ ] Ejecute `npm run start` correctamente.
-- [ ] El sitio abre en `http://localhost:5173/`.
-- [ ] JSON Server abre en `http://localhost:3001/visitantes`.
+* [x] Ejecuté `npm install` sin errores.
+* [x] Ejecuté `npm run start` correctamente.
+* [x] El sitio abre en `http://localhost:5173/`.
+* [x] JSON Server abre en `http://localhost:3001/visitantes`.
 
 ## Funcionalidad
 
-- [ ] El formulario permite guardar registros validos.
-- [ ] Los registros aparecen en `db.json` o en la URL de JSON Server.
-- [ ] La tabla muestra los registros guardados.
-- [ ] El boton actualizar funciona.
-- [ ] El buscador funciona.
-- [ ] El filtro por interes funciona.
-- [ ] El grafico se actualiza con los datos.
-- [ ] La eliminacion de registros funciona con confirmacion.
+* [x] El formulario permite guardar registros válidos.
+* [x] Los registros aparecen en `db.json` o en la URL de JSON Server.
+* [x] La tabla muestra los registros guardados.
+* [x] El botón actualizar funciona.
+* [x] El buscador funciona.
+* [x] El filtro por interés funciona.
+* [x] El gráfico se actualiza con los datos.
+* [x] La eliminación de registros funciona con confirmación.
 
 ## Validaciones
 
-- [ ] El nombre no permite valores vacios o demasiado cortos.
-- [ ] El correo debe tener formato valido.
-- [ ] El telefono exige una longitud adecuada.
-- [ ] El interes principal es obligatorio.
-- [ ] El comentario tiene una longitud minima razonable.
-- [ ] Los mensajes de error son claros.
+* [x] El nombre no permite valores vacíos o demasiado cortos.
+* [x] El correo debe tener formato válido.
+* [x] El teléfono exige una longitud adecuada.
+* [x] El interés principal es obligatorio.
+* [x] El comentario tiene una longitud mínima razonable.
+* [x] Los mensajes de error son claros.
 
 ## Usabilidad y accesibilidad
 
-- [ ] Los botones explican su accion.
-- [ ] Los campos tienen etiquetas claras.
-- [ ] Las imagenes tienen atributo `alt`.
-- [ ] El contraste permite leer comodamente.
-- [ ] El sitio se entiende en celular.
-- [ ] La navegacion con teclado conserva foco visible.
-- [ ] La informacion esta organizada en secciones.
+* [x] Los botones explican su acción.
+* [x] Los campos tienen etiquetas claras.
+* [x] Las imágenes tienen atributo `alt`.
+* [x] El contraste permite leer cómodamente.
+* [x] El sitio se entiende en celular.
+* [x] La navegación con teclado conserva foco visible.
+* [x] La información está organizada en secciones.
 
-## Codigo y estructura
+## Código y estructura
 
-- [ ] El HTML usa estructura semantica.
-- [ ] El CSS esta organizado.
-- [ ] El JavaScript esta separado por responsabilidades.
-- [ ] No hay codigo innecesario evidente.
-- [ ] La consola no muestra errores criticos.
-- [ ] Ejecute `npm run check` y revise los resultados.
+* [x] El HTML usa estructura semántica.
+* [x] El CSS está organizado.
+* [x] El JavaScript está separado por responsabilidades.
+* [x] No hay código innecesario evidente.
+* [x] La consola no muestra errores críticos.
+* [x] Ejecuté `npm run check` y revisé los resultados.
 
 ## Evidencias y documentos
 
-- [ ] Complete `docs/registro-bugs.md`.
-- [ ] Complete `docs/co-evaluacion-pares.md`.
-- [ ] Complete `docs/comparacion-antes-despues.md`.
-- [ ] Complete `docs/plan-mejora.md`.
-- [ ] Agregue capturas en `evidencias/antes/`.
-- [ ] Agregue capturas en `evidencias/despues/`.
-- [ ] Agregue captura de consola en `evidencias/consola/`.
-- [ ] Agregue captura de JSON Server en `evidencias/json-server/`.
+* [x] Completé `docs/registro-bugs.md`.
+* [x] Completé `docs/co-evaluacion-pares.md`.
+* [x] Completé `docs/comparacion-antes-despues.md`.
+* [x] Completé `docs/plan-mejora.md`.
+* [x] Agregué capturas en `evidencias/antes/`.
+* [x] Agregué capturas en `evidencias/despues/`.
+* [x] Agregué captura de consola en `evidencias/consola/`.
+* [x] Agregué captura de JSON Server en `evidencias/json-server/`.
